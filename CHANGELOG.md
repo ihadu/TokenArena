@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.6.2](https://github.com/ihadu/TokenArena/compare/v0.6.1...v0.6.2) (2026-11-30)
+
+
+### Features
+
+* **cli:** add MiniMax Code parser ([d3e4333](https://github.com/ihadu/TokenArena/commit/d3e433356db99157fd46d750c11980c16d68e4d5))
+* **cli:** add DeepSeek Harness parser ([0ad1031](https://github.com/ihadu/TokenArena/commit/0ad1031d2ba8377fdd5ba190db2fef0487617a6c))
+* **web:** add admin analytics, weekly CSV export, and usage comparison updates
+* **worker:** add inactivity sweep cron worker
+
+### Bug Fixes
+
+* **web:** fix admin chart legibility and LAN auth origin handling
+* **worker:** fix Docker build and bundling for the cron worker
+
 ## [0.6.1](https://github.com/ihadu/TokenArena/compare/v0.6.0...v0.6.1) (2026-06-05)
 
 
