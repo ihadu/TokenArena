@@ -19,6 +19,7 @@ import "./parsers/roo-code.js";
 import "./parsers/cursor.js";
 import "./parsers/workbuddy.js";
 import "./parsers/deepseek-harness.js";
+import "./parsers/minimax-code.js";
 
 import { createCli } from "./cli.js";
 import { isMainModule } from "./infrastructure/runtime/main-module.js";
